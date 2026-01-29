@@ -15,4 +15,8 @@
 - followup: 是否需要后续处理（yes/no）
 
 ## 记录
-- (暂无)
+- date: 2026-01-29
+  issue: git push to origin timed out multiple times
+  impact: cannot push branch to remote
+  fix: retry with longer timeout; still failing
+  followup: yes
